@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/4no33/tiny-checkers-01/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/4no33/tiny-checkers-01/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-Deterministic node-budget alpha-beta checkers engine in 4 KB of Python. It plays the house ladder through the env at MAKEFUN_ENV_URL: fixed node budget per move (never a clock), iterative deepening with a transposition table, killer/history move ordering, quiescence on captures, and an endgame-aware evaluation (material, advancement, king centralisation, mobility).
+Deterministic node-budget alpha-beta checkers engine in 4 KB of Python. It plays the house ladder through the env at MAKEFUN_ENV_URL: fixed node budget per move (never a clock), iterative deepening with a transposition table, killer/history move ordering, quiescence on captures, and an endgame-aware evaluation (material, advancement, king centralisation, mobility). For speed, move generation and evaluation iterate per-side piece lists maintained incrementally on make/unmake (no full-board scans), and the node budget tapers by own-move count (48k/30k/14k) to stay inside the trial clock.
 
 ## Run it
 
